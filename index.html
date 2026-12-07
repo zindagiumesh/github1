@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DevOps Engineer Celebration</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #090979, #00d4ff, #7b2ff7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    color: white;
+}
+
+.card {
+    width: 90%;
+    max-width: 550px;
+    padding: 45px 25px;
+    text-align: center;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.3);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    z-index: 2;
+}
+
+.emoji {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #ffe66d;
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.skills span {
+    background: white;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.version {
+    color: #ffe66d;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+button {
+    background: #ffe66d;
+    color: #222;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: white;
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.confetti {
+    position: fixed;
+    top: -15px;
+    width: 10px;
+    height: 15px;
+    animation: fall 3s linear forwards;
+    z-index: 5;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="emoji">🚀 🎉</div>
+
+    <h1>I AM A DEVOPS ENGINEER</h1>
+
+    <h2>Dream Big. Build. Deploy. Repeat!</h2>
+
+    <p>
+        Welcome to my DevOps journey!<br>
+        Learning today, building the future.
+    </p>
+
+    <div class="skills">
+        <span>🐧 Linux</span>
+        <span>🐳 Docker</span>
+        <span>☁️ AWS</span>
+        <span>⚙️ Jenkins</span>
+        <span>☸️ Kubernetes</span>
+        <span>🔧 Git</span>
+    </div>
+
+    <div class="version">
+        VERSION 1.0.0
+    </div>
+
+    <button onclick="celebrate()">
+        🎊 Celebrate My Journey
+    </button>
+
+    <div class="footer">
+        © 2026 | DevOps Engineer | Keep Learning 🚀
+    </div>
+
+</div>
+
+<script>
+function celebrate() {
+
+    const colors = [
+        "#ff4757",
+        "#ffe66d",
+        "#2ed573",
+        "#70a1ff",
+        "#ffffff",
+        "#ff6bcb"
+    ];
+
+    for (let i = 0; i < 100; i++) {
+
+        const confetti = document.createElement("div");
+
+        confetti.className = "confetti";
+
+        confetti.style.left = Math.random() * 100 + "vw";
+
+        confetti.style.backgroundColor =
+            colors[Math.floor(Math.random() * colors.length)];
+
+        confetti.style.animationDuration =
+            (2 + Math.random() * 3) + "s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(() => confetti.remove(), 5000);
+    }
+}
+</script>
+
+</body>
+</html>
+
